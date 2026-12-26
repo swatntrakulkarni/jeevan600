@@ -81,9 +81,8 @@ The dashboard also supports demonstration scenarios for cellular availability, s
 Known failure boundaries: all channels can be unavailable; no ambulance may be available in the sample fleet; sample facilities and travel times may not reflect reality; a browser or local database failure stops the PoC. There is no live connectivity, GPS, traffic routing, hardware, authentication, encryption or operational integration.
 
 ## 7. Demo and pitch links
-- Live demo: **[Add the current temporary demo URL before submission]**. Temporary ngrok URLs can expire; verify the link immediately before sharing.
-- Demo video: **[Add link]**.
-- Pitch deck: **[Add link]**.
+- Demo video: https://drive.google.com/file/d/1ea0rWKJ0M1sGU0V6nZzhA9K0lBGe4jzo/view?usp=sharing
+- Pitch deck: submitted with this entry on Unstop.
 
 ## 8. Team — who built what
 **Swatantra Kulkarni — Individual / solo entry.** Project concept, software architecture, implementation, sample data, testing, documentation and demonstration. No additional team members are claimed.
