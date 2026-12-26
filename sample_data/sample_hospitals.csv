@@ -1,0 +1,4 @@
+id,name,trauma_capable,facilities,base_travel_minutes
+1,Demo Trauma Centre North,1,Trauma;Emergency;Imaging,12
+2,Demo Community Hospital,0,Emergency;General,8
+3,Demo Multispecialty Hospital,1,Trauma;Emergency;Surgery;ICU,18

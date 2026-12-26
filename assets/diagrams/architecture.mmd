@@ -1,0 +1,14 @@
+flowchart TD
+ UI[Streamlit Control Centre] --> SOS[SOS Activation]
+ SOS --> IE[Rule-based Incident Engine]
+ IE --> RS[Response Coordinator]
+ RS --> AM[Parallel Alert Simulator]
+ RS --> HS[Hospital Selector]
+ RS --> AD[Ambulance Dispatcher]
+ NS[Cellular / LoRa Simulator] --> AM
+ DM[Device Monitor] --> UI
+ AN[Analytics] --> UI
+ AM --> DB[(SQLite)]
+ HS --> DB
+ AD --> DB
+ SOS --> DB

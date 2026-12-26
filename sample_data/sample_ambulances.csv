@@ -1,0 +1,4 @@
+id,call_sign,status,capability
+1,DEMO-ALS-01,AVAILABLE,Advanced Life Support (demo)
+2,DEMO-BLS-02,AVAILABLE,Basic Life Support (demo)
+3,DEMO-ALS-03,BUSY,Advanced Life Support (demo)

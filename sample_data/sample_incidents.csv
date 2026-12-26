@@ -1,0 +1,3 @@
+incident_id,severity,status,description
+DEMO-001,HIGH,OPEN,Serious collision; reported bleeding
+DEMO-002,LOW,OPEN,No configured risk indicator reported
